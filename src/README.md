@@ -1,0 +1,1 @@
+"This project functions as a store's product catalog, displaying product images and their corresponding prices, along with various selection options.
